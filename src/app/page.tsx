@@ -1,3 +1,9 @@
-export default function Home() {
-  return <div>안녕하세요.</div>;
+import Header from "@/components/Header";
+
+export default function App() {
+  return (
+    <>
+      <Header />
+    </>
+  );
 }
