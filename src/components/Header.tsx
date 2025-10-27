@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Header() {
   return (
     <header className="header-wrap pt-[24px]">
@@ -12,7 +14,21 @@ export default function Header() {
             </a>
           </div>
         </div>
-        <div className="header__right"></div>
+        <div className="header__right">
+          <div className="header__nav-content">
+            <div className="nav-top">
+              <ul className="flex gap-x-[25px] text-[14px] text-[#888] font-[700]">
+                <li>
+                  <Link href="#">로그인/회원가입</Link>
+                </li>
+                <li>
+                  <Link href="#">고객센터</Link>
+                </li>
+              </ul>
+            </div>
+            <div className="nav-bottom"></div>
+          </div>
+        </div>
       </div>
     </header>
   );
